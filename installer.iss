@@ -1,7 +1,7 @@
 [Setup]
 AppId=PrivilegedVST3
 AppName=PRIVILEGED
-AppVersion=2.0.0
+AppVersion=3.0.0
 AppPublisher=Cheena
 DefaultDirName={autopf}\PRIVILEGED
 DisableDirPage=yes
